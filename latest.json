@@ -1,10 +1,10 @@
 {
-    "version": "1.26.9",
-    "releaseTag": "v1.26.9",
-    "releaseUrl": "https://github.com/sksmsaidkeu/Kotodaman_Simulator/releases/tag/v1.26.9",
-    "setupUrl": "https://github.com/sksmsaidkeu/Kotodaman_Simulator/releases/download/v1.26.9/KotoTester-win-Setup.exe",
-    "setupSha256": "67e195558583fda2ace1e585d80d8fe2e9bae7e7c20f2d9791bb02f6e94f497c",
-    "publishedAt": "2026-11-30T04:17:29Z",
+    "version": "1.26.10",
+    "releaseTag": "v1.26.10",
+    "releaseUrl": "https://github.com/sksmsaidkeu/Kotodaman_Simulator/releases/tag/v1.26.10",
+    "setupUrl": "https://github.com/sksmsaidkeu/Kotodaman_Simulator/releases/download/v1.26.10/KotoTester-win-Setup.exe",
+    "setupSha256": "abb937a2359a422de5b6018f44fbbee9c5a409f087655300256430ad314f9c86",
+    "publishedAt": "2026-12-13T08:53:15Z",
     "mobile": {
         "version": "1.0.10",
         "releaseTag": "mobile-v1.0.10",
